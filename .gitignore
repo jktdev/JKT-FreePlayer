@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+.venv/
+venv/
+env/
+
+# Linters & Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local App Data, Logs & Bundled Binaries
+bin/
+*.log
+*.log.*
+prefs.json
+.jkt_stage_*/
+jkt_sub_*/
+
+# Helper script (optional local use)
+download_full_license.sh
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
