@@ -1,0 +1,51 @@
+name: Bug Report
+description: Report a reproducible bug or crash in JKT FreePlayer
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Please check existing issues before opening a new bug report.
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux (X11)
+        - Linux (Wayland)
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Python, JKT FreePlayer, mpv, yt-dlp, and FFmpeg versions
+      placeholder: "JKT 1.8.0 | Python 3.12 | yt-dlp 2026.x | mpv 0.39 | ffmpeg 7.x"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Launch JKT FreePlayer
+        2. Search or paste URL '...'
+        3. Click '...'
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs (JKTFreePlayer.log)
+      description: Redact personal paths/usernames if desired.
+      render: text
