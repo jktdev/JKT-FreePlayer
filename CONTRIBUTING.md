@@ -9,8 +9,8 @@ JKT FreePlayer is licensed under the **PolyForm Noncommercial License 1.0.0** (`
 ## Development Setup
 
 ```bash
-git clone https://github.com/jktdev/JKT-FreePlayer.git
-cd JKT-FreePlayer
+git clone https://github.com/jktdev/JKTFreePlayer.git
+cd JKTFreePlayer
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
