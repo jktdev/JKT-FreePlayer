@@ -4,6 +4,8 @@
 
 **Modern Obsidian Glass Desktop Media Player & `yt-dlp` Frontend**
 
+https://github.com/user-attachments/assets/b351edc7-8379-4fc3-ad49-5958fd1463fc
+
 [![Version](https://img.shields.io/badge/version-1.8.0-7ef2e3?style=for-the-badge&logo=python&logoColor=0a0b0e)](https://github.com/jktdev/JKT-FreePlayer/releases)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-1c2029?style=for-the-badge)](https://github.com/jktdev/JKT-FreePlayer)
@@ -13,6 +15,10 @@
 *Search media, stream up to 4K/HD via `mpv`, and save MP4 / MP3 with clean embedded subtitles — packaged as a lightweight standalone Python desktop app.*
 
 [Features](#key-features) · [Playback Engine](#resilient-3-tier-playback-engine) · [Installation](#installation) · [Shortcuts](#keyboard-shortcuts) · [Legal](#legal--licensing)
+
+<br />
+
+<img width="1359" height="705" alt="screenshot4" src="https://github.com/user-attachments/assets/1497cdc4-ee03-4371-9ac4-fdfb01158d82" />
 
 </div>
 
@@ -36,6 +42,12 @@
 - **Hardened Self-Management**
   - Automatic `Deno` installation with fail-closed SHA-256 checksum verification against pinned official GitHub releases.
   - Synchronized background `yt-dlp` and `Deno` update checks, zero telemetry, and clean subprocess environment sanitization for PyInstaller & AppImage bundles.
+
+## Interface Preview
+
+<div align="center">
+<img width="1359" height="706" alt="screenshot3" src="https://github.com/user-attachments/assets/836100f7-7b72-4ac6-bb10-f9f20887f40b" />
+</div>
 
 ---
 
