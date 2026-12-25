@@ -6,9 +6,9 @@
 
 https://github.com/user-attachments/assets/b351edc7-8379-4fc3-ad49-5958fd1463fc
 
-[![Version](https://img.shields.io/badge/version-1.8.0-7ef2e3?style=for-the-badge&logo=python&logoColor=0a0b0e)](https://github.com/jktdev/JKT-FreePlayer/releases)
+[![Version](https://img.shields.io/badge/version-1.8.0-7ef2e3?style=for-the-badge&logo=python&logoColor=0a0b0e)](https://github.com/jktdev/JKTFreePlayer/releases)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-1c2029?style=for-the-badge)](https://github.com/jktdev/JKT-FreePlayer)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-1c2029?style=for-the-badge)](https://github.com/jktdev/JKTFreePlayer)
 [![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-ffd98a?style=for-the-badge)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/jktdev)
 
