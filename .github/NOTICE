@@ -1,0 +1,44 @@
+JKT FreePlayer
+Required Notice: Copyright © 2026 jktdev (https://github.com/jktdev)
+
+This software is licensed under the PolyForm Noncommercial License 1.0.0:
+https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+================================================================================
+THIRD-PARTY PYTHON LIBRARIES (Runtime Dependencies)
+================================================================================
+
+1. Pillow (PIL Fork)
+   Website: https://python-pillow.org/
+   License: MIT-CMU (Historical Permission Notice and Disclaimer / Pillow License)
+
+2. Requests
+   Website: https://requests.readthedocs.io/
+   License: Apache License 2.0
+
+3. Python Standard Library (including Tkinter)
+   Website: https://www.python.org/
+   License: Python Software Foundation License Version 2
+
+================================================================================
+EXTERNAL TOOLS INTERFACED VIA SUBPROCESS
+================================================================================
+JKT FreePlayer invokes the following independent third-party tools as separate
+external processes (not statically or dynamically linked into JKT FreePlayer).
+Each tool remains governed by its own respective license:
+
+1. yt-dlp
+   Website: https://github.com/yt-dlp/yt-dlp
+   License: The Unlicense (Public Domain)
+
+2. mpv
+   Website: https://mpv.io/
+   License: GNU GPL v2+ / GNU LGPL v2.1+ (depending on build configuration)
+
+3. FFmpeg
+   Website: https://ffmpeg.org/
+   License: GNU LGPL v2.1+ / GNU GPL v2+ (depending on build configuration)
+
+4. Deno
+   Website: https://deno.com/ (https://github.com/denoland/deno)
+   License: MIT License
